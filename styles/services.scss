@@ -1,92 +1,116 @@
 .services {
-    margin-top: 5%;
     width: 100%;
-
+    padding: 80px 10%;
     display: flex;
     flex-direction: column;
+    gap: 30px;
 
-    .title{
-        margin-left: 5%;
-        width: 90%;
-        text-align: end;
+    .title {
+        font-size: 2rem;
+        font-weight: 700;
+        color: var(--text);
     }
 
-    gap: 30px;
- 
-    color: var(--text);
+    .servicesGrid {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 24px;
+    }
 
     .service {
+        background-color: var(--bgCard);
+        border: 1px solid var(--borderColor);
+        border-radius: 12px;
+        padding: 24px;
         display: flex;
         flex-direction: column;
-        align-items: center;
+        gap: 12px;
+        transition: transform 0.2s ease, border-color 0.2s ease;
 
-        position: relative;
-        width: 55%;
-        height: 230px;
-        background-color: var(--bgCard);
-        border-radius: 8px;
-        padding: 20px;
+        &:hover {
+            transform: translateY(-4px);
+            border-color: var(--textRGB50);
+        }
 
-        .title2 {
-            margin-bottom: 15px;
-            width: 30%;
-            background-color: var(--bgDark);
-            text-align: start;
-            font-size: 1.6rem;
+        .serviceHeader {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+
+            .iconWrapper {
+                width: 40px;
+                height: 40px;
+                background-color: rgba(99, 102, 241, 0.1);
+                border-radius: 8px;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+                color: var(--textRGB50);
+            }
+
+            .title2 {
+                font-size: 1.2rem;
+                font-weight: 600;
+                color: var(--text);
+            }
         }
 
         .desc1 {
-            text-align: center;
-            font-size: 1.2rem;
-            width: 60%;
+            font-size: 0.9rem;
+            color: var(--textMuted);
+        }
 
+        .price {
+            font-size: 1.5rem;
+            font-weight: 700;
+            color: var(--textRGB50);
+            margin: 8px 0;
         }
 
         .products {
             display: flex;
-            justify-content: space-between;
-            width: 70%;
-            padding: 5px;
+            flex-direction: column;
+            gap: 8px;
+            margin: 10px 0;
+            flex-grow: 1;
 
-            .name,
-            .value {
-                text-align: center;
-                font-size: 1.2rem;
+            .productItem {
+                font-size: 0.85rem;
+                color: var(--textMuted);
+                display: flex;
+                justify-content: space-between;
+                align-items: flex-start;
+
+                &::before {
+                    content: '✓';
+                    color: var(--textRGB50);
+                    margin-right: 8px;
+                    font-weight: bold;
+                }
+
+                .itemValue {
+                    color: var(--text);
+                    opacity: 0.7;
+                }
             }
+        }
 
-            .value {
-                width: 20%;
+        .btnService {
+            width: 100%;
+            padding: 12px;
+            background-color: transparent;
+            border: 1px solid var(--borderColor);
+            border-radius: 8px;
+            color: var(--text);
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.2s ease;
+
+            &:hover {
+                background-color: var(--textRGB50);
+                border-color: var(--textRGB50);
+                color: white;
             }
-        }
-    }
-
-    .Computadores {
-        align-items: flex-start;
-    }
-
-    .Celulares {
-        width: 80%;
-        height: 260px;
-        margin-left: 8%;
-
-        .title2 {
-            text-align: center;
-        }
-
-        .products {
-            width: 50%;
-        }
-    }
-
-
-    .WebSites {
-        margin-left: 40%;
-        align-items: flex-end;
-
-        .title2 {
-            text-align: end;
-            padding-right: 2%;
-            margin-left: 67%;
         }
     }
 }
