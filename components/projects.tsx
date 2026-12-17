@@ -2,7 +2,8 @@ type Projects = {
     id: number,
     name: string,
     description: string,
-    link: string,
+    linkGithub: string,
+    linkWebsite: null,
     logo: string,
     imgs: string[],
     techs: string[] // Adicionado para as tags da imagem
@@ -10,9 +11,30 @@ type Projects = {
 
 import "../styles/projects.scss";
 
-import LogoOgeorus from "/logod.png";
-import HomeOgeorus from "/home.jpg";
-import PasswordOgeorus from "/password.jpg"
+import LogoOgeorus from "/Ogeorus/logod.png";
+import HomeOgeorus from "/Ogeorus/home.jpg";
+import PasswordOgeorus from "/Ogeorus/password.jpg"
+import SupportOgeorus from "/Ogeorus/support.jpg";
+import UpdateOgeorus from "/Ogeorus/updates.jpeg";
+import LoginOgeorus from "/Ogeorus/login.jpg";
+
+import MgsDownloader from "/MgsDownloader/MgsDownloader.jpeg"
+
+
+import Weather1 from "/WeatherApp/City1.png";
+import Weather2 from "/WeatherApp/City2.png";
+
+import HomeShop from "/ShopSmart/home.png"
+import LimitAddShop from "/ShopSmart/limitAdd.png"
+import HomeItensShop from "/ShopSmart/homeItens.png"
+import DeleteShop from "/ShopSmart/delete.png"
+import EditShop from "/ShopSmart/edit.png"
+
+import HomeLicoes from "/LicoesMgs/licoesHome.jpg"
+import AddLicoes from "/LicoesMgs/licoesAdd.jpg"
+import PageLicoes from "/LicoesMgs/licoesPage.jpg"
+
+
 
 import RenderImgs from "./renderCarrossel.tsx"
 import { GitHubIcon } from "../src/components/icons"
@@ -22,11 +44,53 @@ const myProjects: Projects[] = [
         id: 0,
         name: "Ogeorus Security",
         description: "Plataforma completa de cibersegurança web. Um ecossistema desenvolvido para proteger usuários contra ameaças digitais, incluindo verificador de links maliciosos em tempo real, gerador de senhas de alta segurança com análise de força, verificação de arquivos suspeitos e guia educativo contra vírus e phishing.",
-        link: "https://github.com/MgsTop13/Tcc",
+        linkGithub: "https://github.com/MgsTop13/Tcc",
         logo: LogoOgeorus,
-        imgs: [HomeOgeorus, PasswordOgeorus],
-        techs: ["React", "Node.js", "Express", "APIs", "Tailwind CSS", "Cybersecurity"]
-    }
+        imgs: [HomeOgeorus, PasswordOgeorus, UpdateOgeorus, SupportOgeorus, LoginOgeorus],
+        techs: ["React.js", "Node.js", "Express.js", "APIs Rest", "Cybersecurity", "Gemini Api", "MySQL"]
+    },
+    
+    {
+        id: 1,
+        name: "Mgs Downloader",
+        description: "Simples projeto que instala música e vídeos pelo yt-dlp usando JavaScript",
+        linkGithub: "https://github.com/MgsTop13/MgsDownloader",
+        logo: "TemNao",
+        imgs: [MgsDownloader],
+        techs: ["React.js", "Node.js", "Express.js", "APIs Rest", "yt-dlp"]
+    },
+    
+    {
+        id: 2,
+        name: "Weather",
+        description: "Simples projeto de clima com 3 formas de se utilizar (backend terminal, frontend e app), tendo 3 cidades como escolha (Embu-Guaçu, Taboão da Serra e Itapecirica da Serra)",
+        linkGithub: "https://github.com/MgsTop13/Weather",
+        logo: "TemNao",
+        imgs: [Weather1, Weather2],
+        techs: ["Javascript", "Html", "Scss", "APIs Rest", "React Native"]
+    },
+    
+    {
+        id: 3,
+        name: "Shop-Smart",
+        description: "Simples projeto de compras que você pode utilizar em super-mercados e em shopping, o usuário pode adicionar, remover e editar seu itens podendo adicionar limites para o app avisar se passou do valor desejado",
+        linkGithub: "https://github.com/MgsTop13/Shop-Smart",
+        linkWebsite: "https://shopsmart-mocha.vercel.app",
+        logo: "TemNao",
+        imgs: [HomeShop, LimitAddShop, HomeItensShop, DeleteShop, EditShop],
+        techs: ["React Native", "React.Js", "Scss"]
+    },
+    
+    {
+        id: 4,
+        name: "Mgs Licoes",
+        description: "Website para ajudar a resolver atividades que o aluno salvou separado por escolas",
+        linkGithub: "https://github.com/MgsTop13/Mgs-Licoes",
+        linkWebsite: "https://mgslicoes.onrender.com",
+        logo: "TemNao",
+        imgs: [HomeLicoes, AddLicoes, PageLicoes],
+        techs: ["Node.Js", "React.Js", "Express", "API Rest", "Scss", "Supabase", "MySQL"]
+    },
 ]
 
 export default function ProjectsComponent(){
@@ -49,11 +113,11 @@ export default function ProjectsComponent(){
                         </div>
 
                         <div className="actions">
-                            <a href={project.link} target="_blank" rel="noopener noreferrer" className="btnPrimary">
+                            <a href={project.linkWebsite} target="_blank" rel="noopener noreferrer" className="btnPrimary">
                                 <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
                                 Acessar Projeto
                             </a>
-                            <a href={project.link} target="_blank" rel="noopener noreferrer" className="btnSecondary">
+                            <a href={project.linkGithub} target="_blank" rel="noopener noreferrer" className="btnSecondary">
                                 <GitHubIcon size={18} />
                                 Ver no GitHub
                             </a>

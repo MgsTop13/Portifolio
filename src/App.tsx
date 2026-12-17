@@ -19,7 +19,7 @@ export default function App() {
     <main className="home">
       <header>
         <div className="logo">
-          <span>MG</span> / Dev
+          <span>Mgs</span> / Dev
         </div>
 
         <div className="pages">
@@ -87,7 +87,7 @@ export default function App() {
             <h1 className="cardTitle">BackEnd</h1>
             <ul>
               <li>Node.js, Express.js</li>
-              <li>APIs, MongoDB/SQL</li>
+              <li>APIs, MySQL, PostgreeSQL</li>
             </ul>
           </div>
 
@@ -99,6 +99,19 @@ export default function App() {
             <ul>
               <li>Linux, Redes</li>
               <li>Manutenção, Hardware</li>
+            </ul>
+          </div>
+          
+          <div className="card">
+            <div className="iconWrapper">
+            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <rect x="6" y="2" width="12" height="20" rx="2" ry="2"/>
+  <line x1="11" y1="18" x2="13" y2="18"/>
+</svg>
+            </div>
+            <h1 className="cardTitle">Mobile</h1>
+            <ul>
+              <li>React Native</li>
             </ul>
           </div>
         </div>
@@ -119,14 +132,6 @@ export default function App() {
         <p className="subtitle">Estou disponível para novos projetos de desenvolvimento web e suporte técnico.</p>
 
         <div className="socialCards">
-          <a href="https://wa.me" target="_blank" rel="noopener noreferrer" className="socialCard whatsapp">
-            <div className="iconWrapper"><WhatsappIcon size={24} /></div>
-            <div className="info">
-              <span className="socialName">Fale Comigo</span>
-              <span className="socialDesc">Atendimento Rápido</span>
-            </div>
-          </a>
-          
           <a href="https://github.com/MgsTop13" target="_blank" rel="noopener noreferrer" className="socialCard github">
             <div className="iconWrapper"><GitHubIcon size={24} /></div>
             <div className="info">
@@ -135,29 +140,40 @@ export default function App() {
             </div>
           </a>
 
-          <a href="https://linkedin.com" target="_blank" rel="noopener noreferrer" className="socialCard linkedin">
+          <a href="https://www.linkedin.com/in/marcos-santos-62722238b" target="_blank" rel="noopener noreferrer" className="socialCard linkedin">
             <div className="iconWrapper"><LinkedInIcon size={24} /></div>
             <div className="info">
               <span className="socialName">Rede Profissional</span>
-              <span className="socialDesc">linkedin.com/in/marcos</span>
+              <span className="socialDesc">linkedin.com/in/Marcos-Santos</span>
             </div>
           </a>
 
-          <a href="https://instagram.com" target="_blank" rel="noopener noreferrer" className="socialCard instagram">
+          <a href="https://www.instagram.com/mgs.dev13?bqrl=aW4wbjJhZWcwandv" target="_blank" rel="noopener noreferrer" className="socialCard instagram">
             <div className="iconWrapper"><InstagramIcon size={24} /></div>
             <div className="info">
               <span className="socialName">Dia a Dia & Dicas</span>
-              <span className="socialDesc">@marcos.dev</span>
+              <span className="socialDesc">@mgs.dev13</span>
             </div>
           </a>
-        </div>
+          
+          <a href="" target="_blank" rel="noopener noreferrer" className="socialCard instagram">
+            <div className="iconWrapper"><FacebookIcon size={24} /></div>
+            <div className="info">
+              <span className="socialName">Dia a Dia & Dicas</span>
+              <span className="socialDesc">@mgs.dev13</span>
+            </div>
+          </a>
+          
+          </div>
+          
+        
 
         {/* Card de Email extra (opcional, como na imagem) */}
         <div className="emailCard">
           <div className="iconWrapper"><MailIcon /></div>
           <div className="info">
             <span className="socialName">Email</span>
-            <span className="socialDesc">mgs.dev@contato.com</span>
+            <span className="socialDesc">mgs.dev13@gmail.com</span>
           </div>
         </div>
       </div>

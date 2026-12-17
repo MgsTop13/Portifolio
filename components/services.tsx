@@ -10,35 +10,50 @@ interface Services {
     img: string;
 };
 
+
 const myServices: Services[] = [
-    {
-        id: 0,
-        name: "Computadores",
-        description: "Manutenção em pc's ou laptop's",
-        services: ["Limpeza de Hardware", "Troca de pasta térmica", "Upgrade de peças"],
-        logo: "ntenhokk",
-        value: [49.99, 14.99, 74.99],
-        img: "aaa"
-    },
-    {
-        id: 1,
-        name: "Celulares",
-        description: "Manutenção em celulares android's",
-        services: ["Manutenção de tela/display", "Manutenção de conectores", "Troca de baterias", "Problemas de sistemas"],
-        logo: "ntenhokk",
-        value: [119.90, 59.99, 74.99, 34.99],
-        img: "aaa"
-    },
-    {
-        id: 2,
-        name: "WebSites",
-        description: "Desenvolvimento de sites para lojas",
-        services: ["Site simples", "Site com integração a apps", "Sites complexos"],
-        logo: "ntenhokk",
-        value: [599.99, 999.99, 1899.99],
-        img: "aaa"
-    }
-]
+  {
+    id: 0,
+    name: "Computadores",
+    description: "Manutenção em PCs e notebooks",
+    services: [
+      "Limpeza de hardware",
+      "Troca de pasta térmica",
+      "Upgrade de peças"
+    ],
+    logo: "ntenhokk",
+    value: [49.99, 14.99, 74.99],
+    img: "aaa"
+  },
+  {
+    id: 1,
+    name: "Celulares",
+    description: "Manutenção em smartphones Android",
+    services: [
+      "Manutenção de tela/display",
+      "Manutenção de conectores",
+      "Troca de baterias",
+      "Problemas de sistemas"
+    ],
+    logo: "ntenhokk",
+    value: [249.99, 119.99, 179.99, 59.99],
+    img: "aaa"
+  },
+  {
+    id: 2,
+    name: "Websites",
+    description: "Desenvolvimento de sites e aplicações web",
+    services: [
+      "Site simples",
+      "Site com integração a APIs e serviços",
+      "Sites e sistemas complexos"
+    ],
+    logo: "ntenhokk",
+    value: [599.99, 1199.99, 2499.99],
+    img: "aaa"
+  }
+];
+
 
 // Função para pegar o menor preço (para exibir "A partir de")
 const getMinPrice = (values: number[]) => Math.min(...values).toFixed(2).replace('.', ',');
