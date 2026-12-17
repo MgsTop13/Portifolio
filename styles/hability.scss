@@ -71,3 +71,73 @@
         }
     }
 }
+
+// ============================================
+// RESPONSIVIDADE HABILIDADES
+// ============================================
+
+@media (max-width: 768px) {
+    .cardsHability {
+        padding: 60px 5%;
+
+        .title {
+            font-size: 1.7rem;
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+
+            .card {
+                padding: 20px;
+
+                .cardTitle {
+                    font-size: 1.1rem;
+                }
+
+                ul li {
+                    font-size: 0.9rem;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 468px) {
+    .cardsHability {
+        padding: 40px 4%;
+
+        .title {
+            font-size: 1.4rem;
+            margin-bottom: 24px;
+        }
+
+        .cards {
+            grid-template-columns: 1fr;
+            gap: 16px;
+
+            .card {
+                padding: 18px;
+                gap: 12px;
+
+                .iconWrapper {
+                    width: 36px;
+                    height: 36px;
+                }
+
+                .cardTitle {
+                    font-size: 1rem;
+                }
+
+                ul {
+                    gap: 6px;
+
+                    li {
+                        font-size: 0.85rem;
+                    }
+                }
+            }
+        }
+    }
+}

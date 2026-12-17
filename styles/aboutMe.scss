@@ -5,7 +5,7 @@
     align-items: center;
     padding: 80px 10%;
     gap: 5%;
-    min-height: calc(100vh - 70px); // Ocupa a tela toda menos o header
+    min-height: calc(100vh - 70px);
 
     .textAboutMe {
         width: 55%;
@@ -17,7 +17,7 @@
             font-size: 3.5rem;
             font-weight: 700;
             line-height: 1.1;
-            
+
             span {
                 background: linear-gradient(to right, var(--textRGB0), var(--textRGB50));
                 -webkit-background-clip: text;
@@ -112,7 +112,6 @@
         justify-content: flex-end;
         padding-bottom: 20px;
 
-        // EFEITO RGB APENAS AQUI
         &::after,
         &::before {
             content: '';
@@ -184,4 +183,144 @@
     syntax: "<angle>";
     initial-value: 0deg;
     inherits: false;
+}
+
+// ============================================
+// RESPONSIVIDADE ABOUT ME
+// ============================================
+
+@media (max-width: 768px) {
+    .aboutMe {
+        flex-direction: column;
+        padding: 60px 5%;
+        gap: 40px;
+        min-height: auto;
+        text-align: center;
+
+        .textAboutMe {
+            width: 100%;
+            align-items: center;
+
+            .greeting {
+                font-size: 2.5rem;
+            }
+
+            .role {
+                font-size: 1.3rem;
+            }
+
+            .description {
+                font-size: 1rem;
+                max-width: 100%;
+            }
+
+            .badges {
+                justify-content: center;
+                flex-wrap: wrap;
+            }
+
+            .actions {
+                justify-content: center;
+                flex-wrap: wrap;
+
+                .btnPrimary,
+                .btnSecondary {
+                    padding: 10px 24px;
+                    font-size: 0.95rem;
+                }
+            }
+        }
+
+        .cardMe {
+            width: 280px;
+            height: 360px;
+
+            img {
+                width: 80%;
+            }
+
+            .text {
+                .titleRGB {
+                    font-size: 1.3rem;
+                }
+
+                .textRGB {
+                    font-size: 0.85rem;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 468px) {
+    .aboutMe {
+        padding: 40px 4%;
+        gap: 30px;
+
+        .textAboutMe {
+            gap: 16px;
+
+            .greeting {
+                font-size: 1.9rem;
+            }
+
+            .role {
+                font-size: 1.1rem;
+            }
+
+            .description {
+                font-size: 0.9rem;
+                line-height: 1.5;
+            }
+
+            .badges {
+                gap: 10px;
+
+                .badge {
+                    padding: 6px 12px;
+                    font-size: 0.8rem;
+
+                    .dot {
+                        width: 6px;
+                        height: 6px;
+                    }
+                }
+            }
+
+            .actions {
+                flex-direction: column;
+                width: 100%;
+                gap: 10px;
+
+                .btnPrimary,
+                .btnSecondary {
+                    width: 100%;
+                    text-align: center;
+                    padding: 12px 20px;
+                    font-size: 0.9rem;
+                }
+            }
+        }
+
+        .cardMe {
+            width: 240px;
+            height: 310px;
+            padding-bottom: 16px;
+
+            img {
+                width: 82%;
+                top: 16px;
+            }
+
+            .text {
+                .titleRGB {
+                    font-size: 1.1rem;
+                }
+
+                .textRGB {
+                    font-size: 0.8rem;
+                }
+            }
+        }
+    }
 }

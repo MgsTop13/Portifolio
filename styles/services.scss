@@ -114,3 +114,103 @@
         }
     }
 }
+
+// ============================================
+// RESPONSIVIDADE SERVIÇOS
+// ============================================
+
+@media (max-width: 768px) {
+    .services {
+        padding: 60px 5%;
+        gap: 24px;
+
+        .title {
+            font-size: 1.7rem;
+        }
+
+        .servicesGrid {
+            grid-template-columns: repeat(2, 1fr);
+            gap: 18px;
+        }
+
+        .service {
+            padding: 20px;
+
+            .serviceHeader {
+                .title2 {
+                    font-size: 1.1rem;
+                }
+            }
+
+            .price {
+                font-size: 1.3rem;
+            }
+
+            .products .productItem {
+                font-size: 0.8rem;
+            }
+
+            .btnService {
+                padding: 10px;
+                font-size: 0.9rem;
+            }
+        }
+    }
+}
+
+@media (max-width: 468px) {
+    .services {
+        padding: 40px 4%;
+        gap: 20px;
+
+        .title {
+            font-size: 1.4rem;
+        }
+
+        .servicesGrid {
+            grid-template-columns: 1fr;
+            gap: 16px;
+        }
+
+        .service {
+            padding: 18px;
+            gap: 10px;
+
+            .serviceHeader {
+                gap: 10px;
+
+                .iconWrapper {
+                    width: 36px;
+                    height: 36px;
+                }
+
+                .title2 {
+                    font-size: 1rem;
+                }
+            }
+
+            .desc1 {
+                font-size: 0.85rem;
+            }
+
+            .price {
+                font-size: 1.2rem;
+                margin: 4px 0;
+            }
+
+            .products {
+                gap: 6px;
+                margin: 6px 0;
+
+                .productItem {
+                    font-size: 0.8rem;
+                }
+            }
+
+            .btnService {
+                padding: 10px;
+                font-size: 0.85rem;
+            }
+        }
+    }
+}

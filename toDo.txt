@@ -1,0 +1,6 @@
+12/17/2026:
+Reponsividade com Deepseek (Ele e zika)
+
+Necessario:
+Arrumar links das paginas;
+Se puder, fazer uma api automatica de valores (Celulares)

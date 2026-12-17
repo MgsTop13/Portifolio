@@ -14,8 +14,8 @@ body {
     --textMuted: #9CA3AF;
     --borderColor: #2A2A35;
 
-    --textRGB0: #8B5CF6; 
-    --textRGB50: #6366F1; 
+    --textRGB0: #8B5CF6;
+    --textRGB50: #6366F1;
     --textRGB100: #8B5CF6;
 
     background-color: var(--bgDark);
@@ -23,9 +23,24 @@ body {
     -webkit-font-smoothing: antialiased;
 }
 
-// Container global para limitar a largura e centralizar
 .home {
     max-width: 1440px;
     margin: 0 auto;
-    padding-top: 70px; // Compensa o header fixo
+    padding-top: 70px;
+}
+
+// ============================================
+// RESPONSIVIDADE GLOBAL
+// ============================================
+
+@media (max-width: 768px) {
+    .home {
+        padding-top: 70px;
+    }
+}
+
+@media (max-width: 468px) {
+    .home {
+        padding-top: 60px;
+    }
 }

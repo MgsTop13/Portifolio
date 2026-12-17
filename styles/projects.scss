@@ -115,7 +115,6 @@
     }
 }
 
-// Carrossel e Modal (mantidos, mas sem glows)
 .carousel-container {
     position: relative;
     width: 100%;
@@ -249,5 +248,173 @@
 
         &.left { left: 20px; }
         &.right { right: 20px; }
+    }
+}
+
+// ============================================
+// RESPONSIVIDADE PROJETOS
+// ============================================
+
+@media (max-width: 768px) {
+    .projects {
+        padding: 60px 5%;
+
+        .card {
+            flex-direction: column;
+            min-height: auto;
+
+            .imgs {
+                width: 100%;
+                border-right: none;
+                border-bottom: 1px solid var(--borderColor);
+                padding: 16px;
+                min-height: 260px;
+            }
+
+            .info {
+                width: 100%;
+                padding: 24px;
+                gap: 12px;
+
+                .titleCard {
+                    font-size: 1.6rem;
+                }
+
+                .descriptionCard {
+                    font-size: 0.95rem;
+                }
+
+                .actions {
+                    margin-top: 12px;
+
+                    .btnPrimary,
+                    .btnSecondary {
+                        padding: 10px 20px;
+                        font-size: 0.9rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .carousel-container {
+        .carousel-btn {
+            width: 36px;
+            height: 36px;
+
+            &.left { left: 8px; }
+            &.right { right: 8px; }
+        }
+    }
+
+    .image-modal {
+        .modal-btn {
+            width: 40px;
+            height: 40px;
+
+            &.left { left: 12px; }
+            &.right { right: 12px; }
+        }
+    }
+}
+
+@media (max-width: 468px) {
+    .projects {
+        padding: 40px 4%;
+
+        .card {
+            border-radius: 12px;
+
+            .imgs {
+                padding: 12px;
+                min-height: 200px;
+            }
+
+            .info {
+                padding: 18px;
+                gap: 10px;
+
+                .tag {
+                    font-size: 0.7rem;
+                }
+
+                .titleCard {
+                    font-size: 1.3rem;
+                }
+
+                .descriptionCard {
+                    font-size: 0.85rem;
+                    line-height: 1.5;
+                }
+
+                .techs {
+                    gap: 6px;
+
+                    span {
+                        padding: 5px 10px;
+                        font-size: 0.7rem;
+                    }
+                }
+
+                .actions {
+                    flex-direction: column;
+                    width: 100%;
+                    gap: 10px;
+
+                    .btnPrimary,
+                    .btnSecondary {
+                        width: 100%;
+                        justify-content: center;
+                        padding: 10px 16px;
+                        font-size: 0.85rem;
+                    }
+                }
+            }
+        }
+    }
+
+    .carousel-container {
+        .carousel-btn {
+            width: 32px;
+            height: 32px;
+
+            &.left { left: 6px; }
+            &.right { right: 6px; }
+        }
+
+        .carousel-indicators {
+            bottom: 8px;
+            gap: 6px;
+
+            .carousel-dot {
+                width: 6px;
+                height: 6px;
+
+                &.active {
+                    width: 16px;
+                }
+            }
+        }
+
+        .carousel-hint {
+            font-size: 0.6rem;
+            bottom: 8px;
+            right: 8px;
+        }
+    }
+
+    .image-modal {
+        .modal-close {
+            top: 12px;
+            right: 12px;
+        }
+
+        .modal-btn {
+            width: 36px;
+            height: 36px;
+
+            &.left { left: 8px; }
+            &.right { right: 8px; }
+        }
     }
 }

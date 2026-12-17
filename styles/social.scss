@@ -1,11 +1,14 @@
 .social {
     width: 100%;
+    max-width: 100%;
     padding: 80px 10%;
+    overflow-x: hidden;
 
     .title {
         font-size: 2rem;
         font-weight: 700;
         margin-bottom: 10px;
+        color: var(--text);
     }
 
     .subtitle {
@@ -16,9 +19,10 @@
 
     .socialCards {
         display: grid;
-        grid-template-columns: repeat(4, 1fr);
+        grid-template-columns: repeat(4, minmax(0, 1fr)); // minmax(0, 1fr) impede que o texto force o card pra fora
         gap: 20px;
         margin-bottom: 20px;
+        width: 100%;
 
         .socialCard {
             background-color: var(--bgCard);
@@ -27,8 +31,10 @@
             padding: 20px;
             display: flex;
             align-items: center;
-            gap: 16px;
+            gap: 14px;
             text-decoration: none;
+            min-width: 0; // Permite que o conteúdo encolha dentro do grid
+            overflow: hidden;
             transition: transform 0.2s ease, border-color 0.2s ease;
 
             &:hover {
@@ -46,28 +52,34 @@
                 align-items: center;
                 justify-content: center;
                 color: var(--text);
-                flex-shrink: 0;
+                flex-shrink: 0; // Nunca deixa o ícone ser esmagado
             }
 
             .info {
                 display: flex;
                 flex-direction: column;
+                min-width: 0; // Essencial para o text-overflow funcionar
+                flex: 1;
 
                 .socialName {
                     font-size: 1rem;
                     font-weight: 600;
                     color: var(--text);
+                    line-height: 1.3;
                 }
 
                 .socialDesc {
                     font-size: 0.8rem;
                     color: var(--textMuted);
+                    line-height: 1.3;
+                    word-break: break-word;
+                    overflow-wrap: anywhere;
                 }
             }
         }
     }
 
-    // Card de email (largura total ou menor)
+    // Card de email
     .emailCard {
         background-color: var(--bgCard);
         border: 1px solid var(--borderColor);
@@ -75,9 +87,11 @@
         padding: 20px;
         display: flex;
         align-items: center;
-        gap: 16px;
-        width: fit-content;
-        min-width: 250px;
+        gap: 14px;
+        width: 100%;
+        max-width: 320px;
+        min-width: 0;
+        overflow: hidden;
 
         .iconWrapper {
             width: 40px;
@@ -88,21 +102,175 @@
             align-items: center;
             justify-content: center;
             color: var(--text);
+            flex-shrink: 0;
         }
 
         .info {
             display: flex;
             flex-direction: column;
+            min-width: 0;
+            flex: 1;
 
             .socialName {
                 font-size: 1rem;
                 font-weight: 600;
                 color: var(--text);
+                line-height: 1.3;
             }
 
             .socialDesc {
                 font-size: 0.8rem;
                 color: var(--textMuted);
+                line-height: 1.3;
+                word-break: break-word;
+                overflow-wrap: anywhere;
+            }
+        }
+    }
+}
+
+// ============================================
+// RESPONSIVIDADE SOCIAL
+// ============================================
+
+// Telas intermediárias / Notebooks menores e Tablets (1024px pra baixo)
+@media (max-width: 1024px) {
+    .social {
+        padding: 70px 6%;
+
+        .socialCards {
+            grid-template-columns: repeat(2, minmax(0, 1fr)); // 2 colunas no tablet
+            gap: 16px;
+        }
+
+        .emailCard {
+            max-width: 100%;
+        }
+    }
+}
+
+@media (max-width: 768px) {
+    .social {
+        padding: 60px 5%;
+
+        .title {
+            font-size: 1.7rem;
+        }
+
+        .subtitle {
+            font-size: 0.95rem;
+            margin-bottom: 28px;
+        }
+
+        .socialCards {
+            grid-template-columns: repeat(2, minmax(0, 1fr));
+            gap: 14px;
+            margin-bottom: 14px;
+
+            .socialCard {
+                padding: 16px;
+                gap: 12px;
+
+                .iconWrapper {
+                    width: 36px;
+                    height: 36px;
+                }
+
+                .info {
+                    .socialName {
+                        font-size: 0.95rem;
+                    }
+
+                    .socialDesc {
+                        font-size: 0.75rem;
+                    }
+                }
+            }
+        }
+
+        .emailCard {
+            padding: 16px;
+            gap: 12px;
+            max-width: 100%;
+
+            .iconWrapper {
+                width: 36px;
+                height: 36px;
+            }
+
+            .info {
+                .socialName {
+                    font-size: 0.95rem;
+                }
+
+                .socialDesc {
+                    font-size: 0.75rem;
+                }
+            }
+        }
+    }
+}
+
+@media (max-width: 468px) {
+    .social {
+        padding: 40px 4%;
+
+        .title {
+            font-size: 1.4rem;
+        }
+
+        .subtitle {
+            font-size: 0.85rem;
+            margin-bottom: 20px;
+        }
+
+        .socialCards {
+            grid-template-columns: 1fr; // 1 coluna no celular
+            gap: 12px;
+            margin-bottom: 12px;
+
+            .socialCard {
+                padding: 14px;
+                gap: 12px;
+                width: 100%;
+                box-sizing: border-box;
+
+                .iconWrapper {
+                    width: 36px;
+                    height: 36px;
+                }
+
+                .info {
+                    .socialName {
+                        font-size: 0.9rem;
+                    }
+
+                    .socialDesc {
+                        font-size: 0.75rem;
+                    }
+                }
+            }
+        }
+
+        .emailCard {
+            padding: 14px;
+            gap: 12px;
+            width: 100%;
+            max-width: 100%;
+
+            .iconWrapper {
+                width: 36px;
+                height: 36px;
+            }
+
+            .info {
+                .socialName {
+                    font-size: 0.9rem;
+                }
+
+                .socialDesc {
+                    font-size: 0.75rem;
+                }
             }
         }
     }
