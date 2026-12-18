@@ -7,7 +7,7 @@ import "../styles/global.scss";
 import "../styles/hability.scss";
 import "../styles/social.scss";
 
-import { InstagramIcon, FacebookIcon, WhatsappIcon, LinkedInIcon, GitHubIcon } from "./components/icons";
+import { InstagramIcon, FacebookIcon, LinkedInIcon, GitHubIcon } from "./components/icons";
 
 
 export default function App() {
@@ -166,7 +166,7 @@ export default function App() {
 
         {/* Card de Email extra (opcional, como na imagem) */}
         <div className="emailCard">
-          <div className="iconWrapper"><MailIcon /></div>
+          <div className="iconWrapper"></div>
           <div className="info">
             <span className="socialName">Email</span>
             <span className="socialDesc">mgs.dev13@gmail.com</span>
