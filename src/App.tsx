@@ -18,8 +18,8 @@ import {
     MobileIcon
 } from "./components/icons";
 
-const todayYear: date = new Date();
-const birthday: date = new Date(2009, 9, 16);
+const todayYear = new Date();
+const birthday = new Date(2009, 9, 16);
 const myAge: number = todayYear.getFullYear() - birthday.getFullYear();
 
 
