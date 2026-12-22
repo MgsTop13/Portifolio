@@ -19,7 +19,7 @@ import {
 } from "./components/icons";
 
 const todayYear: date = new Date();
-const birthday: date = new Date(2009, 09, 16);
+const birthday = new Date(2009, 09, 16);
 const myAge: number = todayYear.getFullYear() - birthday.getFullYear();
 
 
