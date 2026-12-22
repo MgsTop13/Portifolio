@@ -1,4 +1,4 @@
-import "../styles/services.scss";
+import "../../styles/services.scss";
 
 interface Services {
     id: number,

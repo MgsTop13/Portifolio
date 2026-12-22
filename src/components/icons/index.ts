@@ -3,3 +3,7 @@ export { default as FacebookIcon } from "./FacebookIcon";
 export { default as WhatsappIcon } from "./WhatsappIcon";
 export { default as LinkedInIcon } from "./LinkedInIcon";
 export { default as GitHubIcon } from "./GitHubIcon";
+export { default as FrontendIcon } from "./FrontendIcon";
+export { default as BackendIcon } from "./BackendIcon";
+export { default as InfraIcon } from "./InfraIcon.tsx";
+export { default as MobileIcon } from "./MobileIcon.tsx"
