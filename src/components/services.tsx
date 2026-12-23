@@ -88,7 +88,7 @@ export default function ServicesC() {
                     </div>
 
                     <button className="btnService">
-                        {service.linkRepo ? "Fazer orçamento" : "Em manuntenção..."}
+                        {service?.linkRepo ? "Fazer orçamento" : "Em manuntenção..."}
                     </button>
                 </div>
             ))}
