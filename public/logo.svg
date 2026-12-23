@@ -1,0 +1,21 @@
+
+<svg xmlns="http://www.w3.org/2000/svg"
+     viewBox="0 0 320 100"
+     fill="none">
+
+  <defs>
+    <linearGradient id="purple" x1="0" y1="0" x2="320" y2="100">
+      <stop offset="0%" stop-color="#8B5CF6"/>
+      <stop offset="100%" stop-color="#6366F1"/>
+    </linearGradient>
+  </defs>
+
+  <text x="160" y="68"
+        text-anchor="middle"
+        font-family="Arial, sans-serif"
+        font-size="108"
+        font-weight="700"
+        letter-spacing="-3"
+        fill="url(#purple)">&lt;Mgs/&gt;
+  </text>
+</svg>

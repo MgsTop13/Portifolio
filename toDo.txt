@@ -1,6 +1,3 @@
-12/22/2026:
-Icones SVG (Anyone's wanted it, but i make LOL)
-
 Necessario:
 Arrumar links das paginas;
 Se puder, fazer uma api automatica de valores (Celulares)

@@ -6,4 +6,4 @@ export { default as GitHubIcon } from "./GitHubIcon";
 export { default as FrontendIcon } from "./FrontendIcon";
 export { default as BackendIcon } from "./BackendIcon";
 export { default as InfraIcon } from "./InfraIcon.tsx";
-export { default as MobileIcon } from "./MobileIcon.tsx"
+export { default as MobileIcon } from "./MobileIcon.tsx";

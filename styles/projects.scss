@@ -73,36 +73,67 @@
 
             .actions {
                 display: flex;
-                gap: 12px;
+                flex-direction: column;
+                gap: 10px;
                 margin-top: 20px;
+                width: 100%;
 
                 // Shared base for all action buttons
                 .btnPrimary,
+                .btnDownload,
                 .btnPrimaryFalse,
                 .btnSecondary {
                     display: inline-flex;
                     align-items: center;
                     justify-content: center;
                     gap: 8px;
-                    padding: 12px 24px;
-                    border-radius: 8px;
+                    padding: 12px 20px;
+                    border-radius: 10px;
                     text-decoration: none;
                     font-weight: 600;
-                    font-size: 0.95rem;
+                    font-size: 0.92rem;
                     line-height: 1;
-                    transition: opacity 0.2s, background 0.2s, border-color 0.2s;
-                }
+                    width: 100%;
+                    box-sizing: border-box;
+                    transition: all 0.2s ease;
 
-                .btnPrimary {
-                    background: linear-gradient(135deg, var(--textRGB0), var(--textRGB50));
-                    color: white;
-
-                    &:hover {
-                        opacity: 0.9;
+                    svg {
+                        flex-shrink: 0;
                     }
                 }
 
-                // Disabled / unavailable primary button
+                // Primário: Website (roxo sólido)
+                .btnPrimary {
+                    background: linear-gradient(135deg, var(--textRGB0), var(--textRGB50));
+                    color: white;
+                    border: 1px solid transparent;
+                    box-shadow: 0 4px 14px rgba(124, 58, 237, 0.25);
+
+                    &:hover {
+                        opacity: 0.92;
+                        transform: translateY(-1px);
+                        box-shadow: 0 6px 20px rgba(124, 58, 237, 0.35);
+                    }
+                }
+
+                // Secundário de destaque: Download (outline roxo)
+                .btnDownload {
+                    background: rgba(124, 58, 237, 0.08);
+                    color: var(--text);
+                    border: 1.5px solid rgba(124, 58, 237, 0.45);
+
+                    svg {
+                        color: var(--textRGB50);
+                    }
+
+                    &:hover {
+                        background: rgba(124, 58, 237, 0.15);
+                        border-color: var(--textRGB50);
+                        transform: translateY(-1px);
+                    }
+                }
+
+                // Disabled / unavailable button
                 .btnPrimaryFalse {
                     color: var(--textMuted);
                     background-color: rgba(255, 255, 255, 0.04);
@@ -113,28 +144,24 @@
                         rgba(255, 255, 255, 0.03) 6px,
                         rgba(255, 255, 255, 0.03) 12px
                     );
-                    border: 1px solid var(--borderColor);
+                    border: 1px dashed var(--borderColor);
                     cursor: not-allowed;
                     pointer-events: none;
                     user-select: none;
-                    opacity: 0.65;
-
-                    svg,
-                    .icon {
-                        width: 1.05em;
-                        height: 1.05em;
-                        flex-shrink: 0;
-                        opacity: 0.75;
-                    }
+                    opacity: 0.6;
+                    font-weight: 500;
                 }
 
+                // Terciário: GitHub
                 .btnSecondary {
                     background-color: transparent;
                     border: 1px solid var(--borderColor);
                     color: var(--text);
+                    font-weight: 500;
 
                     &:hover {
                         background-color: var(--bgCardHover);
+                        border-color: rgba(255, 255, 255, 0.2);
                     }
                 }
             }
@@ -319,6 +346,20 @@
 // RESPONSIVIDADE PROJETOS
 // ============================================
 
+@media (min-width: 1024px) {
+    .projects .card .info .actions {
+        flex-direction: row;
+        flex-wrap: wrap;
+
+        .btnPrimary,
+        .btnDownload,
+        .btnSecondary {
+            width: auto;
+            flex: 1 1 auto;
+        }
+    }
+}
+
 @media (max-width: 768px) {
     .projects {
         padding: 60px 5%;
@@ -352,6 +393,7 @@
                     margin-top: 12px;
 
                     .btnPrimary,
+                    .btnDownload,
                     .btnPrimaryFalse,
                     .btnSecondary {
                         padding: 10px 20px;
@@ -427,6 +469,7 @@
                     gap: 10px;
 
                     .btnPrimary,
+                    .btnDownload,
                     .btnPrimaryFalse,
                     .btnSecondary {
                         width: 100%;

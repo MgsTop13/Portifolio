@@ -4,6 +4,7 @@ type Projects = {
     description: string,
     linkGithub: string,
     linkWebsite?: string,
+    linkApp?: string,
     logo: string,
     imgs: string[],
     techs: string[] // Adicionado para as tags da imagem
@@ -34,7 +35,7 @@ import AddLicoes from "/LicoesMgs/licoesAdd.jpg"
 import PageLicoes from "/LicoesMgs/licoesPage.jpg"
 
 import RenderImgs from "./renderCarrossel.tsx"
-import { GitHubIcon } from "../components/icons"
+import { GitHubIcon, FrontendIcon, MobileIcon } from "../components/icons"
 
 const myProjects: Projects[] = [
     {
@@ -62,6 +63,7 @@ const myProjects: Projects[] = [
         name: "Weather",
         description: "Simples projeto de clima com 3 formas de se utilizar (backend terminal, frontend e app), tendo 3 cidades como escolha (Embu-Guaçu, Taboão da Serra e Itapecirica da Serra)",
         linkGithub: "https://github.com/MgsTop13/Weather",
+        linkApp: "https://github.com/MgsTop13/Weather/releases/latest/download/app-release.apk",
         logo: "TemNao",
         imgs: [Weather1, Weather2],
         techs: ["Javascript", "Html", "Scss", "APIs Rest", "React Native"]
@@ -73,6 +75,7 @@ const myProjects: Projects[] = [
         description: "Simples projeto de compras que você pode utilizar em super-mercados e em shopping, o usuário pode adicionar, remover e editar seu itens podendo adicionar limites para o app avisar se passou do valor desejado",
         linkGithub: "https://github.com/MgsTop13/Shop-Smart",
         linkWebsite: "https://shopsmart-mocha.vercel.app",
+        linkApp: "https://github.com/MgsTop13/Shop-Smart/releases/latest/download/Shop-Smart.apk",
         logo: "TemNao",
         imgs: [HomeShop, LimitAddShop, HomeItensShop, DeleteShop, EditShop],
         techs: ["React Native", "React.Js", "Scss"]
@@ -102,7 +105,7 @@ export default function ProjectsComponent(){
                         <span className="tag">PROJETO EM DESTAQUE</span>
                         <h1 className="titleCard">{project.name}</h1>
                         <h3 className="descriptionCard">{project.description}</h3>
-                        
+
                         <div className="techs">
                             {project.techs.map((tech, index) => (
                                 <span key={index}>{tech}</span>
@@ -110,11 +113,34 @@ export default function ProjectsComponent(){
                         </div>
 
                         <div className="actions">
-                            <a href={project.linkWebsite} target="_blank" rel="noopener noreferrer" className={project.linkWebsite ? "btnPrimary" : "btnPrimaryFalse"}>
-                                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
-                                {project.linkWebsite ? "Acessar" : "Não disponivel"}
+                            <a
+                                href={project.linkWebsite}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={project.linkWebsite ? "btnPrimary" : "btnPrimaryFalse"}
+                                title={project.linkWebsite ? "Abrir website do projeto" : "Site não disponível"}
+                            >
+                                {project.linkWebsite && <FrontendIcon size={18} />}
+                                {project.linkWebsite ? "Acessar website" : "Site não disponível"}
                             </a>
-                            <a href={project.linkGithub} target="_blank" rel="noopener noreferrer" className="btnSecondary">
+
+                            <a
+                                href={project.linkApp}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className={project.linkApp ? "btnDownload" : "btnPrimaryFalse"}
+                                title={project.linkApp ? "Baixar APK para Android" : "App não disponível para download"}
+                            >
+                                {project.linkApp && <MobileIcon size={18} />}
+                                {project.linkApp ? "Baixar APK" : "App não disponível para download"}
+                            </a>
+
+                            <a
+                                href={project.linkGithub}
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                className="btnSecondary"
+                            >
                                 <GitHubIcon size={18} />
                                 Ver no GitHub
                             </a>
